@@ -15,3 +15,34 @@ Gaining foundational knowledge of Generative AI, its working principles, applica
 
 <img width="1000" height="909" alt="image" src="https://github.com/user-attachments/assets/710cdf14-0257-4759-ad3a-d75ba65c1458" />
 Verification link : [https://www.skills.google/public_profiles/7c50658c-cea5-4e8d-a840-fd900745584a](url)
+
+
+
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <h3>Introduction to Generative AI – Google</h3>
+      <p>
+        Successfully completed Google's Introduction to
+        Generative AI course.
+      </p>
+      <ul>
+        <li>Generative AI Fundamentals</li>
+        <li>Large Language Models (LLMs)</li>
+        <li>Real-world AI Applications</li>
+        <li>Capabilities and Limitations of Gen AI</li>
+      </ul>
+      <p>
+  <strong>Verification Link:</strong>
+  <a href="https://www.skills.google/public_profiles/7c50658c-cea5-4e8d-a840-fd900745584a)" target="_blank">
+    Verify Certificate
+  </a>
+</p>
+    </td>
+    <td width="35%" align="center">
+      <img src="https://github.com/user-attachments/assets/710cdf14-0257-4759-ad3a-d75ba65c1458"
+           width="100%"
+           alt="Google Gen AI Certificate">
+    </td>
+  </tr>
+</table>
