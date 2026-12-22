@@ -70,7 +70,7 @@
         the <strong>Google's Attention Mechanism</strong> certification! 🚀
       </p>
       <p>
-        **Attention Mechanism – Google:** Successfully completed Google’s Attention Mechanism course, covering how models focus on relevant input information using query, key, value, and self-attention concepts.
+        Attention Mechanism – Google: Successfully completed Google’s Attention Mechanism course, covering how models focus on relevant input information using query, key, value, and self-attention concepts.
       </p>
       <p>
         <strong>Verification Link:</strong>
