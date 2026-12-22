@@ -59,3 +59,33 @@
     </td>
   </tr>
 </table>
+
+
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <h3>3. Basics of Attention Mechanism by Google </h3>
+      <p>
+        Excited to share that I've successfully completed
+        the <strong>Google's Attention Mechanism</strong> certification! 🚀
+      </p>
+      <p>
+        **Attention Mechanism – Google:** Successfully completed Google’s Attention Mechanism course, covering how models focus on relevant input information using query, key, value, and self-attention concepts.
+      </p>
+      <p>
+        <strong>Verification Link:</strong>
+        <a href="https://www.skills.google/public_profiles/7c50658c-cea5-4e8d-a840-fd900745584a)" target="_blank">
+          Verify Certificate
+        </a>
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img
+        src="https://cdn.qwiklabs.com/CyCbNDlPSGkFwzzVYMf9HiPW8XY5cJfLT3jGMVcw7%2Bo%3D"
+        width="100%"
+        alt="Artificial Attention Mechanism Certificate by Google"
+      />
+    </td>
+  </tr>
+</table>
+
